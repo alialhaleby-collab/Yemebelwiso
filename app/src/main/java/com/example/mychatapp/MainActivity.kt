@@ -14,6 +14,6 @@ class MainActivity : AppCompatActivity() {
         webView.settings.javaScriptEnabled = true
         webView.settings.domStorageEnabled = true
         webView.webViewClient = WebViewClient()
-        webView.loadUrl("https://example.com")
+        webView.loadUrl("https://YOUR-REAL-URL.com")
     }
 }
