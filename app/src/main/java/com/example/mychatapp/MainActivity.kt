@@ -14,6 +14,7 @@ class MainActivity : AppCompatActivity() {
         webView.settings.javaScriptEnabled = true
         webView.settings.domStorageEnabled = true
         webView.webViewClient = WebViewClient()
-        webView.loadUrl("https://YOUR-REAL-URL.com")
+        webView.loadUrl("https://الرابط_الحقيقي")
+        android.widget.Toast.makeText(this, "اهلا وسهلا", android.widget.Toast.LENGTH_LONG).show()
     }
 }
