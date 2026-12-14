@@ -3,6 +3,7 @@ package com.example.mychatapp
 import android.os.Bundle
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 
 class MainActivity : AppCompatActivity() {
@@ -14,7 +15,8 @@ class MainActivity : AppCompatActivity() {
         webView.settings.javaScriptEnabled = true
         webView.settings.domStorageEnabled = true
         webView.webViewClient = WebViewClient()
-        webView.loadUrl("https://الرابط_الحقيقي")
-        android.widget.Toast.makeText(this, "اهلا وسهلا", android.widget.Toast.LENGTH_LONG).show()
+        webView.loadUrl("https://example.com")
+
+        Toast.makeText(this, "اهلا وسهلا", Toast.LENGTH_LONG).show()
     }
 }
