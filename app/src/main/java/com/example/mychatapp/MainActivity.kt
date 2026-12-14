@@ -15,7 +15,7 @@ class MainActivity : AppCompatActivity() {
         webView.settings.javaScriptEnabled = true
         webView.settings.domStorageEnabled = true
         webView.webViewClient = WebViewClient()
-        webView.loadUrl("https://YOUR-SITE.com")
+        webView.loadUrl("https://your-real-chat.com")
 
         Toast.makeText(this, "اهلا وسهلا", Toast.LENGTH_LONG).show()
     }
